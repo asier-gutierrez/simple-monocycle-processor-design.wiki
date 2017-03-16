@@ -1,6 +1,6 @@
-#Diseño y realización de un procesador avanzado
+# Diseño y realización de un procesador avanzado
 
-##Arquitectura de computadores
+## Arquitectura de computadores
 
 **Iván Martín y Asier Gutiérrez**
 
