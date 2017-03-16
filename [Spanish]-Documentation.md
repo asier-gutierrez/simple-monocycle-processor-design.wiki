@@ -14,7 +14,7 @@
 <li>Bibliografía</li>
 <ol>
 
-##Definición de las instrucciones
+## Definición de las instrucciones
 
 La tarea de un procesador es la de procesar instrucciones y dar resultados, así pues, el diseño de un procesador varía en cuanto a las instrucciones que tenga que poder ejecutar.
 
